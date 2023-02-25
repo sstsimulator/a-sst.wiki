@@ -11,3 +11,14 @@ The Ember component supports the creation of communication skeletons in A-SST. [
 The initial prototype release of the BFS motif is available in the [SST-Elements devel branch](https://github.com/sstsimulator/sst-elements/tree/devel) and can be found at src/sst/elements/ember/mpi/motifs/emberBFS.cc
 
 The necessary input files and example run commands can be found under the ISB-BFS subdirectory of this code repository.
+
+### ISB Triangle Count ###
+
+A triangle count Ember motif is now available in the [SST-Elements devel branch](https://github.com/sstsimulator/sst-elements/tree/devel) and can be found at [src/sst/elements/ember/mpi/motifs/embertricount.cc](https://github.com/sstsimulator/sst-elements/blob/devel/src/sst/elements/ember/mpi/motifs/embertricount.cc).
+
+* The motif currently provides a communication skeleton. Compute modeling is under development.
+* Only the triangle counting part of the computation is currently modeled.
+* Data layout and task creation very closely follows the SHAD/GMT reference implementation.
+* The multithreaded SHAD/GMT runtime is, in effect, replaced with a very simplified runtime implemented using the available non-blocking MPI operations in Ember/Firefly. The accuracy impacts of this simplified runtime are currently being assessed. Further refinement of this part of the motif may be required (note, rank0 currently acts as a dedicated task server, so an e.g. 8-rank triangle count computation should be simulated using 9 Ember ranks).
+
+Further details on running the motif are available in [src/sst/elements/ember/mpi/motifs/README-tricount.txt](https://github.com/sstsimulator/sst-elements/blob/devel/src/sst/elements/ember/mpi/motifs/README-tricount.txt) and an example SST input is in [src/sst/elements/ember/test/tricount.py](https://github.com/sstsimulator/sst-elements/blob/devel/src/sst/elements/ember/test/tricount.py).
