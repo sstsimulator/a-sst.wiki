@@ -8,9 +8,9 @@ The Ember component supports the creation of communication skeletons in A-SST. [
 
 ### ISB Breadth First Search (BFS) ###
 
-The initial prototype release of the BFS motif is available in the [SST-Elements devel branch](https://github.com/sstsimulator/sst-elements/tree/devel) and can be found at src/sst/elements/ember/mpi/motifs/emberBFS.cc
+The second version of the BFS motif is available in the [SST-Elements devel branch](https://github.com/sstsimulator/sst-elements/tree/devel) and can be found [here](https://github.com/sstsimulator/sst-elements/blob/devel/src/sst/elements/ember/mpi/motifs/emberBFS.cc).
 
-The necessary input files and example run commands can be found under the ISB-BFS subdirectory of this code repository.
+Information on how to use these models, as well as necessary input files and example run commands can be found under the [ISB-BFS](https://github.com/sstsimulator/a-sst/tree/main/ISB-BFS) subdirectory of this repository.
 
 ### ISB Triangle Count ###
 
