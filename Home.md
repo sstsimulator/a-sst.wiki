@@ -12,6 +12,8 @@ The second version of the BFS motif is available in the [SST-Elements devel bran
 
 Information on how to use these models, as well as necessary input files and example run commands can be found under the [ISB-BFS](https://github.com/sstsimulator/a-sst/tree/main/ISB-BFS) subdirectory of this repository.
 
+A presentation detailing how data was collected and processed for these models is located in the ISB-BFS directory, [here](https://github.com/sstsimulator/a-sst/blob/main/ISB-BFS/BFS-Ember-Slides.pdf).
+
 ### ISB Triangle Count ###
 
 A triangle count Ember motif is now available in the [SST-Elements devel branch](https://github.com/sstsimulator/sst-elements/tree/devel) and can be found at [src/sst/elements/ember/mpi/motifs/embertricount.cc](https://github.com/sstsimulator/sst-elements/blob/devel/src/sst/elements/ember/mpi/motifs/embertricount.cc).
