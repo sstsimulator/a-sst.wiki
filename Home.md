@@ -16,7 +16,7 @@ A presentation detailing how data was collected and processed for these models i
 
 ### ISB Triangle Count ###
 
-A triangle count Ember motif is now available in the [SST-Elements devel branch](https://github.com/sstsimulator/sst-elements/tree/devel) and can be found at [src/sst/elements/ember/mpi/motifs/embertricount.cc](https://github.com/sstsimulator/sst-elements/blob/devel/src/sst/elements/ember/mpi/motifs/embertricount.cc).
+A triangle count Ember motif is now available in [SST-Elements](https://github.com/sstsimulator/sst-elements) and can be found at [src/sst/elements/ember/mpi/motifs/embertricount.cc](https://github.com/sstsimulator/sst-elements/blob/master/src/sst/elements/ember/mpi/motifs/embertricount.cc).
 
 * The motif currently provides a communication skeleton. Compute modeling is under development.
 * Only the triangle counting part of the computation is currently modeled.
