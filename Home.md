@@ -24,3 +24,9 @@ A triangle count Ember motif is now available in [SST-Elements](https://github.c
 * The multithreaded SHAD/GMT runtime is, in effect, replaced with a very simplified runtime implemented using the available non-blocking MPI operations in Ember/Firefly. The accuracy impacts of this simplified runtime are currently being assessed. Further refinement of this part of the motif may be required (note, rank0 currently acts as a dedicated task server, so an e.g. 8-rank triangle count computation should be simulated using 9 Ember ranks).
 
 Further details on running the motif are available in [src/sst/elements/ember/mpi/motifs/README-tricount.txt](https://github.com/sstsimulator/sst-elements/blob/devel/src/sst/elements/ember/mpi/motifs/README-tricount.txt) and an example SST input is in [src/sst/elements/ember/test/tricount.py](https://github.com/sstsimulator/sst-elements/blob/devel/src/sst/elements/ember/test/tricount.py).
+
+### Perlmutter Platform Model ###
+A merlin platform file ([perlmutter_plaform..py](https://github.com/sstsimulator/a-sst/blob/main/system-models/perlmutter_platform.py)) for the Perlmutter system can be used to simulate a simplified Perlmutter system.  There are also examples available on how to use the platform file:
+
+* [perlmutter_allreduce.py](https://github.com/sstsimulator/a-sst/blob/main/system-models/perlmutter_allreduce.py) simulates a system scale allreduce using the ember framework.
+* [perlmutter_128_test.py](]https://github.com/sstsimulator/a-sst/blob/main/system-models/perlmutter_128_test.py) executes the merlin test_nic simulation using the perlmutter platform file.
