@@ -29,4 +29,4 @@ Further details on running the motif are available in [src/sst/elements/ember/mp
 A merlin platform file ([perlmutter_plaform..py](https://github.com/sstsimulator/a-sst/blob/main/system-models/perlmutter_platform.py)) for the Perlmutter system can be used to simulate a simplified Perlmutter system.  There are also examples available on how to use the platform file:
 
 * [perlmutter_allreduce.py](https://github.com/sstsimulator/a-sst/blob/main/system-models/perlmutter_allreduce.py) simulates a system scale allreduce using the ember framework.
-* [perlmutter_128_test.py](]https://github.com/sstsimulator/a-sst/blob/main/system-models/perlmutter_128_test.py) executes the merlin test_nic simulation using the perlmutter platform file.
+* [perlmutter_128_test.py](https://github.com/sstsimulator/a-sst/blob/main/system-models/perlmutter_128_test.py) executes the merlin test_nic simulation using the perlmutter platform file.
